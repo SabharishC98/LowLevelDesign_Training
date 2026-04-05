@@ -1,0 +1,60 @@
+LLD
+System design or sys architecture is called as HLD or LLD
+
+HLD - xerox machine, place, one person to handle it (not deeply)
+LLD - money-investors, things needed, location, promotion, employee, expenses (deep)
+
+
+the initial approach to write the program is called as HLD
+in detail about the initial approach like choosing how many classes, class name, access modifiers, methods is called LLD
+
+
+to achieve lld:
+prerequisite:
+define class, create objects, use inbuilt data structures and algo libraries
+
+array, sort, ll, searching, sets, hash table
+
+
+inheritance, encapsulation, abstraction, polymorphism
+
+diagram based on uml is very much different from er diagram
+
+
+uml based diagram in terms of lld is much more than er diagrams where every single detail about the class, entity, data type, access modifiers also connections or relations will be mentioned
+
+design principles of lld:
+dry- don't repeat yourself
+yagni- you aren't gonna need it
+kiss- keep it simple stupid
+SOLID -
+single responsibility principle
+open close principle
+liskov substitution principle
+interface segregation principle -
+dependency inversion principle
+
+
+OOD relationships:
+1.Association - talks about links between classes e.g.: order and customer
+2.Application - whole part relationship where parts can exist independently e.g.: library mgmt. - lib has books, though books exist without lib
+3.Composition - strong part relationship where parts cannot exist without being hold e.g.: house & rooms - rooms cannot exist without house
+4.Multiplicity - defines how many instances are linked e.g.: rooms banish if house is destroyed (one to one, one to many, many to many)
+
+atm communicates with bank server
+atm uses account but account exists independently
+account & transaction , transaction cannot exist without account
+account & account holder
+account & transactions
+one atm can accept many cards & one card can be used in many ATMs .
+
+types of uml diagrams:
+1.use case
+2.class
+3.sequence
+4.activity
+5.state
+6.component
+7.deployment
+
+client - invoker
